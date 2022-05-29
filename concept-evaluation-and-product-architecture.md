@@ -18,6 +18,8 @@
 
 # PRODUCT ARCHITECTURE
 ## 3.3 Functional Clustering
+![Presentation22](https://user-images.githubusercontent.com/105198273/170879820-1f30b416-5ef0-47d4-b62b-ba9cc7f63238.jpg)
+
 
 ## Sub Systems Identified
 1. Entertaining unit
